@@ -7,9 +7,11 @@ SoquShield is the Soqucoin wallet for Android and iOS. Google Play and the App S
 ## Install the APK
 
 1. Open the latest release on the Releases page.
-2. Download the `.apk` file and `SHA256SUMS`.
-3. Check the file's SHA-256 against `SHA256SUMS` and the release notes.
+2. Download the `.apk` file. Take `SHA256SUMS` too when the release has one.
+3. Check the file's SHA-256 against `SHA256SUMS` or the release notes.
 4. Open the APK on your phone to install it.
+
+Releases from 2.4.1 on carry `SHA256SUMS`. Older releases give each file's SHA-256 in their notes.
 
 Every APK since 2.0.0 is signed with the same key. A new release installs over the one you have.
 The signing certificate's SHA-256 digest is
